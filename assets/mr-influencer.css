@@ -79,9 +79,17 @@
   z-index: 0
 }
 
+/* The video stays hidden until its first frame is actually rendered, so
+   videos with a black opening frame never cover the cover image. */
 .mr-influencer__media video {
   z-index: 1;
-  background: transparent
+  background: transparent;
+  opacity: 0;
+  transition: opacity .3s ease
+}
+
+.mr-influencer__card.is-video-ready .mr-influencer__media video {
+  opacity: 1
 }
 
 .mr-influencer__ctrl {
@@ -181,7 +189,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .mr-influencer__ctrl,
-  .mr-influencer__btn {
+  .mr-influencer__btn,
+  .mr-influencer__media video {
     transition: none
   }
 }

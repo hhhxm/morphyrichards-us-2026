@@ -34,6 +34,9 @@
 
     video.addEventListener('playing', function () {
       el.classList.add('is-playing');
+      // Reveal the video only once it really renders, so a black opening
+      // frame cannot cover the poster image.
+      el.classList.add('is-video-ready');
     });
     video.addEventListener('pause', function () {
       el.classList.remove('is-playing');

@@ -25,15 +25,43 @@
     {%- if section.blocks.size > 0 -%}
       <div class="mr-influencer__grid">
         {%- for block in section.blocks -%}
-          {%- if block.settings.video_url != blank -%}
-            {%- assign poster = block.settings.poster_url -%}
-            {%- if poster == blank -%}
-              {%- assign poster = 'mr-influencer-' | append: forloop.index | append: '.jpg' | asset_url -%}
-            {%- elsif poster contains '://' -%}
-              {%- comment -%}Absolute URL: keep as is.{%- endcomment -%}
+          {%- comment -%}
+            Select options can hold at most 50 characters, so the picker stores
+            a short key and the matching CDN file is resolved here.
+          {%- endcomment -%}
+          {%- assign video_src = '' -%}
+          {%- case block.settings.video_file -%}
+            {%- when 'pet' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/o/v/1074faf29c2647ed8f709f22fa3c9d3a.mp4' -%}
+            {%- when 'v1' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/548e85ce30644f8e8857b469f3ff1029/548e85ce30644f8e8857b469f3ff1029.HD-720p-3.0Mbps-101841305.mp4' -%}
+            {%- when 'v2' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/8ec9fc00c22a4e47a76b307d6e0d194a/8ec9fc00c22a4e47a76b307d6e0d194a.HD-720p-1.6Mbps-101841312.mp4' -%}
+            {%- when 'v3' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/c7e6547395e84dd0af49e8be0a4615b3/c7e6547395e84dd0af49e8be0a4615b3.HD-720p-3.0Mbps-101841332.mp4' -%}
+            {%- when 'v4' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/d931143cae4c03b8745b5736094303/d931143cae4c03b8745b5736094303.HD-720p-3.0Mbps-101841337.mp4' -%}
+            {%- when 'v5' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/7f320f6348284069ba2fa97d8345dcbc/7f320f6348284069ba2fa97d8345dcbc.HD-720p-1.6Mbps-101841352.mp4' -%}
+            {%- when 'v6' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/ef758ac58f437b94d580c0962364a5/ef758ac58f437b94d580c0962364a5.HD-720p-1.6Mbps-101841366.mp4' -%}
+            {%- when 'v7' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/df9d7653e54d4b9402f0d4d7928fa5/df9d7653e54d4b9402f0d4d7928fa5.HD-720p-1.6Mbps-101841370.mp4' -%}
+            {%- when 'v8' -%}
+              {%- assign video_src = 'https://cdn.shopify.com/videos/c/vp/0d43483e7f4c069931d56de39855f3/0d43483e7f4c069931d56de39855f3.HD-720p-3.0Mbps-101841376.mp4' -%}
+          {%- endcase -%}
+          {%- if video_src != blank -%}
+            {%- comment -%}
+              Cover priority: picked image > built-in cover asset > positional
+              fallback asset (mr-influencer-<n>.jpg).
+            {%- endcomment -%}
+            {%- assign poster = '' -%}
+            {%- if block.settings.poster != blank -%}
+              {%- assign poster = block.settings.poster | image_url: width: 700 -%}
+            {%- elsif block.settings.poster_asset != blank -%}
+              {%- assign poster = block.settings.poster_asset | asset_url -%}
             {%- else -%}
-              {%- comment -%}Theme asset file name, e.g. mr-influencer-1.jpg.{%- endcomment -%}
-              {%- assign poster = poster | asset_url -%}
+              {%- assign poster = 'mr-influencer-' | append: forloop.index | append: '.jpg' | asset_url -%}
             {%- endif -%}
             <div
               class="mr-influencer__card"
@@ -52,13 +80,14 @@
                   >
                 {%- endif -%}
                 <video
-                  preload="metadata"
+                  preload="none"
+                  {%- if poster != blank %} poster="{{ poster }}"{% endif %}
                   muted
                   loop
                   playsinline
                   disablepictureinpicture
                 >
-                  <source src="{{ block.settings.video_url | escape }}" type="video/mp4">
+                  <source src="{{ video_src | escape }}" type="video/mp4">
                 </video>
               </div>
               <div class="mr-influencer__ctrl">
@@ -100,14 +129,75 @@
       "name": "Video card",
       "settings": [
         {
-          "type": "text",
-          "id": "poster_url",
-          "label": "Poster image URL"
+          "type": "select",
+          "id": "video_file",
+          "label": "Video",
+          "default": "",
+          "options": [
+            { "value": "", "label": "None" },
+            {
+              "value": "pet",
+              "label": "New video (pet)"
+            },
+            {
+              "value": "v1",
+              "label": "influencer-video-1.mp4"
+            },
+            {
+              "value": "v2",
+              "label": "influencer-video-2.mp4"
+            },
+            {
+              "value": "v3",
+              "label": "influencer-video-3.mp4"
+            },
+            {
+              "value": "v4",
+              "label": "influencer-video-4.mp4"
+            },
+            {
+              "value": "v5",
+              "label": "influencer-video-5.mp4"
+            },
+            {
+              "value": "v6",
+              "label": "influencer-video-6.mp4"
+            },
+            {
+              "value": "v7",
+              "label": "influencer-video-7.mp4"
+            },
+            {
+              "value": "v8",
+              "label": "influencer-video-8.mp4"
+            }
+          ],
+          "info": "Pick an uploaded video. Newly uploaded videos need to be added to this list by the developer."
         },
         {
-          "type": "text",
-          "id": "video_url",
-          "label": "MP4 video URL"
+          "type": "image_picker",
+          "id": "poster",
+          "label": "Cover image",
+          "info": "Optional. Shown before the video plays."
+        },
+        {
+          "type": "select",
+          "id": "poster_asset",
+          "label": "Built-in cover",
+          "default": "",
+          "options": [
+            { "value": "", "label": "Auto" },
+            { "value": "mr-influencer-1.jpg", "label": "Cover 1" },
+            { "value": "mr-influencer-2.jpg", "label": "Cover 2" },
+            { "value": "mr-influencer-3.jpg", "label": "Cover 3" },
+            { "value": "mr-influencer-4.jpg", "label": "Cover 4" },
+            { "value": "mr-influencer-5.jpg", "label": "Cover 5" },
+            { "value": "mr-influencer-6.jpg", "label": "Cover 6" },
+            { "value": "mr-influencer-7.jpg", "label": "Cover 7" },
+            { "value": "mr-influencer-8.jpg", "label": "Cover 8" },
+            { "value": "mr-influencer-new.jpg", "label": "Cover (new video)" }
+          ],
+          "info": "Used when no cover image is picked above."
         }
       ]
     }
