@@ -1566,6 +1566,17 @@
 .t4s-bottom-bar .bl-47f5eb4c-1063-495d-bfc4-a54c62d219aa .t4s-footer-menu-style2 ul li{margin:0}
 .t4s-bottom-bar .bl-47f5eb4c-1063-495d-bfc4-a54c62d219aa .t4s-footer-linklist li:not(:last-child)::after{content:"|";display:inline-block;margin:0 6px;color:#878787}
 
+/* 页脚产品入口名称较长：宽屏下加宽 Products 列并保持单行。
+   mibao.css 用 !important 把页脚列宽固定为 30%/14%，这里必须同为 !important 才能覆盖。 */
+@media(min-width:1200px){
+  footer #shopify-section-footer .t4s-footer-wrap .t4s-custom-col:nth-child(2){
+    width:19% !important
+  }
+  .t4s-footer-link[href="/products/ductless-portable-air-conditioner-s1-pro"]{
+    white-space:nowrap
+  }
+}
+
 /* 页脚 "Your privacy choices" 图标
    Shopify 文档说明该图标由平台自动注入（.shopify-dns-link-icon），
    但本主题（Kalles 自定义导航）实测不会注入，这里按官方样式手动补齐。 */
