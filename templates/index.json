@@ -24,142 +24,6 @@
         "pd_mb": ""
       }
     },
-    "background_video_9zpn3X": {
-      "type": "background_video",
-      "blocks": {
-        "acaafc05-9a3b-439f-aa0c-7114b54d92de": {
-          "type": "custom_text",
-          "settings": {
-            "text": "First Ductless Portable \n <br> Air Conditioner",
-            "remove_br_tag": false,
-            "tag": "h3",
-            "fontf": "3",
-            "text_cl": "#ffffff",
-            "text_fs": 56,
-            "text_lh": 58,
-            "text_fw": 600,
-            "text_ls": 0,
-            "text_mgb": 20,
-            "font_italic": false,
-            "text_shadow": false,
-            "hidden_mobile": false,
-            "text_fs_mb": 35,
-            "text_lh_mb": 0,
-            "text_ls_mb": 0,
-            "text_mgb_mobile": 15,
-            "animation": "fadeInDown"
-          }
-        },
-        "24cd2232-f4c3-40ec-ad2a-09ee545d420b": {
-          "type": "custom_text",
-          "settings": {
-            "text": "No Heat, No Duct | Instant Cooling | <br>Cool Wider & Further | 3-in-1, AC, <br>Dehumidifier & Fan",
-            "remove_br_tag": false,
-            "tag": "p",
-            "fontf": "inherit",
-            "text_cl": "#ffffff",
-            "text_fs": 20,
-            "text_lh": 30,
-            "text_fw": 500,
-            "text_ls": 0,
-            "text_mgb": 40,
-            "font_italic": false,
-            "text_shadow": false,
-            "hidden_mobile": false,
-            "text_fs_mb": 12,
-            "text_lh_mb": 20,
-            "text_ls_mb": 0,
-            "text_mgb_mobile": 40,
-            "animation": "fadeInUp"
-          }
-        },
-        "390cb6f8-c5fc-44ed-badf-074a03818e5b": {
-          "type": "custom_button",
-          "settings": {
-            "button_text": "LEARN MORE",
-            "button_link": "/products/s1-pro",
-            "target_link": "_self",
-            "fontf": "1",
-            "button_icon_w": 0,
-            "button_style": "default",
-            "button_effect": "sweep-to-top",
-            "pri_cl": "#ec0101",
-            "second_cl": "#ffffff",
-            "pri_cl_hover": "#ffffff",
-            "second_cl_hover": "#222222",
-            "fsbutton": 14,
-            "fwbutton": 500,
-            "button_ls": 0,
-            "button_mh": 40,
-            "button_bdr": 4,
-            "button_pd_lr": 32,
-            "button_mgb": 0,
-            "hidden_mobile": false,
-            "button_icon_w_mb": 0,
-            "fsbutton_mb": 12,
-            "button_mh_mb": 36,
-            "button_pd_lr_mb": 22,
-            "button_ls_mb": 0,
-            "button_mgb_mb": 0,
-            "animation": "fadeInUp"
-          }
-        }
-      },
-      "block_order": [
-        "acaafc05-9a3b-439f-aa0c-7114b54d92de",
-        "24cd2232-f4c3-40ec-ad2a-09ee545d420b",
-        "390cb6f8-c5fc-44ed-badf-074a03818e5b"
-      ],
-      "disabled": true,
-      "settings": {
-        "se_height": "t4s_ratio_cuspx",
-        "custom_dk": true,
-        "height_dk": 760,
-        "custom_tb": true,
-        "height_tb": 750,
-        "custom_mb": true,
-        "height_mb": 650,
-        "image": "shopify://shop_images/MR2_banner01_035e3257-23b3-40dc-9134-d155188a8fdc.jpg",
-        "source": "3",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "file_link": "https://cdn.shopify.com/s/files/1/0610/5209/2628/files/Share_your_brand_story_by_adding_a_video_to_your_store.mp4?v=1641630446",
-        "text_align": "start",
-        "text_align_mb": "start",
-        "content_width": "auto",
-        "cv_pos": 50,
-        "ch_pos": 15,
-        "cv_pos_mb": 85,
-        "ch_pos_mb": 28,
-        "bg_overlay": "#000000",
-        "bg_opacity": 0,
-        "bg_content_cl": "#ffffff",
-        "bg_content_op": 0,
-        "content_pd_tb": 15,
-        "content_pd_lr": 15,
-        "content_pd_tb_mb": 10,
-        "content_pd_lr_mb": 10,
-        "border_bl": false,
-        "br_color": "#222222",
-        "br_bg": "#ffffff",
-        "br_opacity": 50,
-        "br_style": "solid",
-        "br_pd": 20,
-        "br_pd_mb": 10,
-        "time_animation": 1,
-        "animation_delay": 40,
-        "layout": "t4s-container-fluid",
-        "cl_bg": "",
-        "cl_bg_gradient": "",
-        "mg": ",,50px,",
-        "pd": "",
-        "mg_tb": "",
-        "pd_tb": "",
-        "mg_mb": ",,30px,",
-        "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": "top_big_banner{}\ntop_big_banner1{}"
-      }
-    },
     "1646028739ae283905": {
       "type": "slideshow",
       "blocks": {
@@ -302,6 +166,7 @@
         "nav_btn": false,
         "btn_vi": "hover",
         "btn_owl": "default",
+        "btn_icon": "0",
         "btn_shape": "none",
         "btn_cl": "dark",
         "btn_size": "small",
@@ -326,219 +191,39 @@
         "code_cus_css": "index_top_banner1{}"
       }
     },
-    "tabs_collections_products_w7ag7t": {
-      "type": "tabs-collections-products",
-      "blocks": {
-        "tab_item_collection_PqK4Yk": {
-          "type": "tab_item_collection",
-          "settings": {
-            "title": "Portable Air Conditioners",
-            "collection_list": [
-              "portable-air-conditioners"
-            ],
-            "collection_des": "7",
-            "title_cl": "#ffffff",
-            "title_cl_hover": "#ffffff",
-            "subtitle_cl": "#878787",
-            "count_cl": "#222222",
-            "border_cl": "#e5e5e5",
-            "collection_subtitle": "Products",
-            "open_link": "_self",
-            "source": "image",
-            "space_bottom": 20,
-            "space_bottom_mb": 10,
-            "border": false,
-            "item_pd": 0,
-            "item_rd": 0,
-            "img_effect": "none",
-            "b_effect": "none",
-            "image_ratio": "ratio1_1",
-            "image_size": "cover",
-            "image_position": "8",
-            "layout_des": "2",
-            "col_dk": "6",
-            "col_tb": "5",
-            "col_mb": "3",
-            "space_h_item": "10",
-            "space_v_item": "10",
-            "space_h_item_mb": "10",
-            "space_v_item_mb": "10",
-            "loop": true,
-            "au_time": 0,
-            "au_hover": true,
-            "nav_btn": true,
-            "btn_vi": "always",
-            "btn_owl": "outline",
-            "btn_shape": "none",
-            "btn_cl": "primary",
-            "btn_size": "small",
-            "btn_hidden_mobile": true,
-            "nav_dot": true,
-            "dot_owl": "elessi",
-            "dots_cl": "primary",
-            "dots_round": true,
-            "dots_space": 10,
-            "dots_hidden_mobile": false
-          }
-        }
-      },
-      "block_order": [
-        "tab_item_collection_PqK4Yk"
-      ],
-      "disabled": true,
+    "home_advantages": {
+      "type": "custom-html",
       "settings": {
-        "top_heading": "Shop the S1 Series",
-        "tophead_mb": 30,
-        "item_cl": "#000000",
-        "item_cl_active": "#ec0101",
-        "item_bg_active": "#ec0101",
-        "space_between": 30,
-        "layout": "t4s-container-wrap",
+        "code": "<section class=\"mr-adv\">\n  <div class=\"t4s-container\">\n    <div class=\"mr-adv__grid\">\n      <a class=\"mr-adv__item\" href=\"/products/ductless-portable-air-conditioner-s1-pro\">\n        <div class=\"mr-adv__icon\"><svg viewbox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M13 34c-4-2-6-6-6-10 0-7 6-12 13-12 3 0 6 1 8 3\"></path><path d=\"M35 14c4 2 6 6 6 10 0 7-6 12-13 12-3 0-6-1-8-3\"></path><path d=\"M8 8l32 32\"></path></svg></div>\n        <h3>Hose-Free Design</h3>\n        <p>Designed to operate without a conventional exhaust hose.</p>\n      </a>\n      <a class=\"mr-adv__item\" href=\"/products/ductless-portable-air-conditioner-s1-pro\">\n        <div class=\"mr-adv__icon\"><svg viewbox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M24 6v36M8 15l32 18M40 15 8 33\"></path><path d=\"M24 6l-4 5M24 6l4 5M24 42l-4-5M24 42l4-5\"></path></svg></div>\n        <h3>3-in-1 Functionality</h3>\n        <p>Cooling, fan and dehumidifier modes in one unit.</p>\n      </a>\n      <a class=\"mr-adv__item\" href=\"/products/ductless-portable-air-conditioner-s1-pro\">\n        <div class=\"mr-adv__icon\"><svg viewbox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"12\" y=\"8\" width=\"24\" height=\"26\" rx=\"3\"></rect><circle cx=\"18\" cy=\"40\" r=\"3\"></circle><circle cx=\"30\" cy=\"40\" r=\"3\"></circle><path d=\"M18 18h12M18 24h8\"></path></svg></div>\n        <h3>Portable Design</h3>\n        <p>Built-in wheels make repositioning easier.</p>\n      </a>\n    </div>\n  </div>\n</section>",
+        "layout": "t4s-container-fluid",
         "cl_bg": "",
         "cl_bg_gradient": "",
-        "mg": "80px,,100px,",
-        "pd": ",,30px,",
-        "mg_tb": ",,50px,",
-        "pd_tb": ",,50px,",
-        "mg_mb": "50px,,50px,",
-        "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": "collection_product_tabs{}"
-      }
-    },
-    "tabs_collection_9NjXLd": {
-      "type": "tabs-collection",
-      "blocks": {
-        "tab_item_mnLzLk": {
-          "type": "tab_item",
-          "settings": {
-            "title": "All products",
-            "icon_title": "",
-            "collection": "creative",
-            "product_des": "11",
-            "show_vendor": false,
-            "use_cdt": false,
-            "image_ratio": "ratio1_1",
-            "image_size": "cover",
-            "image_position": "8",
-            "content_align": "center",
-            "limit": 12,
-            "col_dk": "6",
-            "col_tb": "3",
-            "col_mb": "3",
-            "space_h_item": "10",
-            "space_v_item": "10",
-            "space_h_item_mb": "10",
-            "space_v_item_mb": "10",
-            "layout_des": "1",
-            "loop": true,
-            "au_time": 0,
-            "au_hover": true,
-            "nav_btn": true,
-            "btn_vi": "always",
-            "btn_owl": "simple",
-            "btn_shape": "none",
-            "btn_cl": "primary",
-            "btn_size": "small",
-            "btn_hidden_mobile": true,
-            "nav_dot": false,
-            "dot_owl": "default",
-            "dots_cl": "dark",
-            "dots_round": true,
-            "dots_space": 10,
-            "dots_hidden_mobile": false,
-            "use_pagination": "none",
-            "enable_bar_lm": true,
-            "btn_icon": false,
-            "button_style": "default",
-            "btns_size": "large",
-            "btns_cl": "dark",
-            "button_effect": "default",
-            "btn_pos": "t4s-text-center"
-          }
-        },
-        "tab_item_CKDHDX": {
-          "type": "tab_item",
-          "settings": {
-            "title": "New&Hot",
-            "icon_title": "",
-            "collection": "classic",
-            "product_des": "11",
-            "show_vendor": false,
-            "use_cdt": false,
-            "image_ratio": "ratio1_1",
-            "image_size": "cover",
-            "image_position": "8",
-            "content_align": "center",
-            "limit": 12,
-            "col_dk": "6",
-            "col_tb": "3",
-            "col_mb": "3",
-            "space_h_item": "10",
-            "space_v_item": "10",
-            "space_h_item_mb": "10",
-            "space_v_item_mb": "10",
-            "layout_des": "1",
-            "loop": true,
-            "au_time": 0,
-            "au_hover": true,
-            "nav_btn": true,
-            "btn_vi": "always",
-            "btn_owl": "simple",
-            "btn_shape": "none",
-            "btn_cl": "primary",
-            "btn_size": "small",
-            "btn_hidden_mobile": true,
-            "nav_dot": false,
-            "dot_owl": "default",
-            "dots_cl": "dark",
-            "dots_round": true,
-            "dots_space": 10,
-            "dots_hidden_mobile": false,
-            "use_pagination": "none",
-            "enable_bar_lm": true,
-            "btn_icon": false,
-            "button_style": "default",
-            "btns_size": "large",
-            "btns_cl": "dark",
-            "button_effect": "default",
-            "btn_pos": "t4s-text-center"
-          }
-        }
-      },
-      "block_order": [
-        "tab_item_mnLzLk",
-        "tab_item_CKDHDX"
-      ],
-      "disabled": true,
-      "settings": {
-        "design_heading": "1",
-        "heading_align": "t4s-text-center",
-        "top_heading": "",
-        "icon_heading": "las la-gem",
-        "top_subheading": "",
-        "tophead_mb": 30,
-        "tabs_des": "base",
-        "tabs_border": "solid",
-        "item_rounded": false,
-        "item_cl": "#222222",
-        "item_bg": "",
-        "item_cl_active": "#ec0101",
-        "item_bg_active": "#56cfe1",
-        "space_between": 40,
-        "tabs_pos": "center",
-        "tabslist_mb": 40,
-        "layout": "t4s-container-wrap",
-        "cl_bg": "",
-        "cl_bg_gradient": "",
-        "mg": ",,150px,",
+        "mg": ",,50px,",
         "pd": "",
         "mg_tb": "",
         "pd_tb": "",
-        "mg_mb": ",,100px,",
+        "mg_mb": ",,40px,",
         "pd_mb": "",
         "use_cus_css": false,
-        "code_cus_css": "collection_tabs{}"
+        "code_cus_css": ""
+      }
+    },
+    "home_s1_spotlight": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "code": "<section class=\"mr-s1\">\n  <div class=\"t4s-container\">\n    <div class=\"mr-s1__grid\">\n      <div class=\"mr-s1__copy\">\n        <p class=\"mr-s1__eyebrow\">S1 Series</p>\n        <h2 class=\"mr-s1__title\">Shop the S1 Series</h2>\n        <p class=\"mr-s1__desc\">Ductless, portable comfort with 3-in-1 cooling, dehumidifying and air circulation. No window kit, no permanent installation — just roll it in and press start.</p>\n        <ul class=\"mr-s1__list\">\n          <li>No hose or window required</li>\n          <li>3-in-1 cool, dehumidify and circulate</li>\n          <li>Smart touchscreen control</li>\n        </ul>\n        <a class=\"mr-s1__btn\" href=\"/collections/portable-air-conditioners\">Explore the collection</a>\n      </div>\n      <a class=\"mr-s1__media\" href=\"/collections/portable-air-conditioners\" aria-label=\"Shop the S1 Series\">\n        <img src=\"https://cdn.shopify.com/s/files/1/1041/9005/0669/files/1_53dd85ce-c9a9-4f5c-be44-8db183b15b9b.png?v=1794800751\" alt=\"Morphy Richards S1 Pro ductless portable air conditioner\" width=\"853\" height=\"1280\" loading=\"lazy\">\n      </a>\n    </div>\n  </div>\n</section>",
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,0px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,0px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
       }
     },
     "top_heading_kgxGWH": {
@@ -684,36 +369,6 @@
         "pd_mb": "",
         "use_cus_css": false,
         "code_cus_css": "middle_video{}"
-      }
-    },
-    "video_featured_37rtG7": {
-      "type": "video_featured",
-      "disabled": true,
-      "settings": {
-        "se_height": "t4s_ratio16_9",
-        "custom_dk": true,
-        "height_dk": 600,
-        "custom_tb": true,
-        "height_tb": 400,
-        "custom_mb": true,
-        "height_mb": 250,
-        "source": "2",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "au_video": false,
-        "loop_video": true,
-        "bg_overlay": "#000000",
-        "bg_opacity": 0,
-        "layout": "t4s-se-container",
-        "cl_bg": "",
-        "cl_bg_gradient": "",
-        "mg": ",,70px,",
-        "pd": "",
-        "mg_tb": "",
-        "pd_tb": "",
-        "mg_mb": ",,60px,",
-        "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": ""
       }
     },
     "slideshow_V9U9hL": {
@@ -895,6 +550,7 @@
         "nav_btn": false,
         "btn_vi": "hover",
         "btn_owl": "default",
+        "btn_icon": "0",
         "btn_shape": "none",
         "btn_cl": "dark",
         "btn_size": "small",
@@ -917,57 +573,6 @@
         "pd_mb": "",
         "use_cus_css": false,
         "code_cus_css": "smart_ideas_with_style{}"
-      }
-    },
-    "top_heading_mDBqdn": {
-      "type": "top_heading",
-      "blocks": {
-        "bl_heading_TkGVUT": {
-          "type": "bl_heading",
-          "settings": {
-            "top_heading": "Over 80 Years of Smart Ideas"
-          }
-        },
-        "bl_subheading_8r9P76": {
-          "type": "bl_subheading",
-          "settings": {
-            "top_subheading": "The unwavering commitmentto adding smart ideas to kitchens and daily life enables thecreation of<br> small appliances that simply make things better.<br><br><br class=\"pc\">"
-          }
-        },
-        "custom_button_RLXWnq": {
-          "type": "custom_button",
-          "settings": {
-            "button_label": "LEARN MORE",
-            "button_link": "/pages/about-us",
-            "open_link": "_self",
-            "btn_icon": false,
-            "button_style": "outline",
-            "btn_size": "large",
-            "btn_cl": "primary",
-            "button_effect": "default"
-          }
-        }
-      },
-      "block_order": [
-        "bl_heading_TkGVUT",
-        "bl_subheading_8r9P76",
-        "custom_button_RLXWnq"
-      ],
-      "disabled": true,
-      "settings": {
-        "design_heading": "1",
-        "heading_align": "t4s-text-center",
-        "layout": "t4s-container-wrap",
-        "cl_bg": "",
-        "cl_bg_gradient": "",
-        "mg": ",,50px,",
-        "pd": "",
-        "mg_tb": "",
-        "pd_tb": "",
-        "mg_mb": ",,30px,",
-        "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": ""
       }
     },
     "slideshow_9YFgNC": {
@@ -1160,6 +765,7 @@
         "nav_btn": false,
         "btn_vi": "hover",
         "btn_owl": "default",
+        "btn_icon": "0",
         "btn_shape": "none",
         "btn_cl": "dark",
         "btn_size": "small",
@@ -1184,34 +790,90 @@
         "code_cus_css": "the_origin_of_smart_ides{}"
       }
     },
-    "video_featured_MBahgy": {
-      "type": "video_featured",
-      "disabled": true,
+    "image_text_EEEJae": {
+      "type": "image_text",
+      "blocks": {
+        "bl_image_eEfeVc": {
+          "type": "bl_image",
+          "settings": {
+            "image1": "shopify://shop_images/logo_779e2803-f1a0-4ab2-8440-21215e9478df.png",
+            "col_dk": "6",
+            "col_tb": "6",
+            "layout_des": "carousel",
+            "post_mobile": "reverse",
+            "image_ratio": "ratioadapt",
+            "image_size": "cover",
+            "image_position": "8",
+            "loop": true,
+            "au_time": 5,
+            "au_hover": true,
+            "nav_btn": false,
+            "btn_vi": "hover",
+            "btn_owl": "default",
+            "btn_shape": "none",
+            "btn_cl": "dark",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        },
+        "bl_text_tdqwCt": {
+          "type": "bl_text",
+          "settings": {
+            "col_dk": "6",
+            "col_tb": "6",
+            "text_size": "30,15",
+            "txt_align": "start",
+            "sub_heading": "",
+            "heading": "Morphy Richards Showcases 90 Years of Smart Ideas at IFA Berlin 2026",
+            "font_size_heading": 44,
+            "text": "<p>Morphy Richards displays its latest appliance innovations at IFA Berlin 2026, celebrating 90 years of design heritage and smart ideas for modern living.</p>",
+            "subhd_color": "#000000",
+            "hd_color": "#000000",
+            "des_color": "#000000",
+            "use_shadow": false,
+            "button_label": "LEARN MORE",
+            "button_link": "/blogs/news/morphy-richards-showcases-90-years-of-smart-ideas-at-ifa-berlin-2026",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "large",
+            "btn_cl": "custom1",
+            "button_effect": "sweep-to-top"
+          }
+        }
+      },
+      "block_order": [
+        "bl_image_eEfeVc",
+        "bl_text_tdqwCt"
+      ],
       "settings": {
-        "se_height": "t4s_ratio16_9",
-        "custom_dk": true,
-        "height_dk": 600,
-        "custom_tb": true,
-        "height_tb": 400,
-        "custom_mb": true,
-        "height_mb": 250,
-        "source": "2",
-        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
-        "au_video": false,
-        "loop_video": true,
-        "bg_overlay": "#000000",
-        "bg_opacity": 0,
-        "layout": "t4s-se-container",
-        "cl_bg": "",
+        "design_heading": "1",
+        "heading_align": "t4s-text-start",
+        "top_heading": "Latest Updates",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "space_h_item": "0",
+        "space_v_item": "0",
+        "space_h_item_mb": "0",
+        "space_v_item_mb": "0",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "rgba(0,0,0,0)",
         "cl_bg_gradient": "",
-        "mg": ",,100px,",
+        "mg": ",,50px,",
         "pd": "",
         "mg_tb": "",
         "pd_tb": "",
-        "mg_mb": ",,100px,",
+        "mg_mb": ",,20px,",
         "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": ""
+        "use_cus_css": true,
+        "code_cus_css": "latest_updates{}\nimage_with_text{}"
       }
     },
     "custom_section_6FnNcm": {
@@ -1352,28 +1014,824 @@
         "code_cus_css": "customer_form{}"
       }
     },
-    "image_text_EEEJae": {
-      "type": "image_text",
+    "logo_list_WgBNfh": {
+      "type": "logo_list",
       "blocks": {
-        "bl_image_eEfeVc": {
-          "type": "bl_image",
+        "logo_item_bbc": {
+          "type": "logo_item",
           "settings": {
-            "image1": "shopify://shop_images/logo_779e2803-f1a0-4ab2-8440-21215e9478df.png",
-            "col_dk": "6",
-            "col_tb": "6",
-            "layout_des": "carousel",
-            "post_mobile": "reverse",
-            "image_ratio": "ratioadapt",
+            "image": "shopify://shop_images/ln1_3x_a3582c21-585f-4d90-a8a6-6236a959b270.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_times": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/ln2_3x_3d5477ee-46d0-48a8-88d4-0029041f6a92.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_yahoo": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/In3_3x_b216ec6f-8631-4153-8627-8d6eecf40d53.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_nyt": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/In4_3x_fa6fda66-1f02-4e04-bda6-4154b04397dc.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_wsj": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/In5_3x_967d122b-6339-4ee0-ad4c-ab9344d1b9b7.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_bloomberg": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/In6_3x_286cb841-1dc4-44dc-b33e-4135bb76ca14.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_cbs": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/In7_3x_8f2c59b6-d5a7-480b-b623-330adccb2da5.jpg",
+            "url": ""
+          }
+        },
+        "logo_item_J9VYWg": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/apnews.png",
+            "url": ""
+          }
+        },
+        "logo_item_nzqrUn": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/wallstreet_Online.png",
+            "url": ""
+          }
+        },
+        "logo_item_dTfLDD": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/Lavanguardia.png",
+            "url": ""
+          }
+        },
+        "logo_item_bFG9Qa": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/Vietnam.png",
+            "url": ""
+          }
+        },
+        "logo_item_4GHfwr": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/1_6834ffe4-3d68-4a39-91b0-08eda656aa6a.png",
+            "url": ""
+          }
+        },
+        "logo_item_zMKNf7": {
+          "type": "logo_item",
+          "settings": {
+            "image": "shopify://shop_images/The_Strait_Times.png",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_item_bbc",
+        "logo_item_times",
+        "logo_item_yahoo",
+        "logo_item_nyt",
+        "logo_item_wsj",
+        "logo_item_bloomberg",
+        "logo_item_cbs",
+        "logo_item_J9VYWg",
+        "logo_item_nzqrUn",
+        "logo_item_dTfLDD",
+        "logo_item_bFG9Qa",
+        "logo_item_4GHfwr",
+        "logo_item_zMKNf7"
+      ],
+      "name": "Logo list",
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-start",
+        "top_heading": "Latest News and Insights",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "img_effect": "none",
+        "b_effect": "none",
+        "open_link": "_blank",
+        "layout_des": "2",
+        "click_image": "data-goto",
+        "nav_thumbs": false,
+        "col_dk": "7",
+        "col_tb": "7",
+        "col_mb": "3",
+        "space_item": "30",
+        "space_item_mb": "30",
+        "loop": true,
+        "au_time": 3,
+        "au_hover": true,
+        "nav_btn": false,
+        "btn_vi": "always",
+        "btn_owl": "outline",
+        "btn_shape": "none",
+        "btn_cl": "primary",
+        "btn_size": "small",
+        "btn_hidden_mobile": false,
+        "nav_dot": true,
+        "dot_owl": "default",
+        "dots_cl": "primary",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,70px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,50px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": "latest_news_and_insights{}\nslider_show_half{}"
+      }
+    },
+    "home_hot_reads": {
+      "type": "feature_columns",
+      "blocks": {
+        "bl_hot_1": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/4_13_2025_16_6eec17c2-28d7-41bc-8e08-1d5789a1f75b.jpg",
+            "sub_title": "",
+            "title": "How to Set Up Your Ductless Portable AC Before First Use",
+            "text": "<p>To ensure you unlock its full potential and enjoy a seamless experience from the very start, please take a few moments to familiarize yourself with the following setup and safety guidelines. Your journey to perfect home climate control begins with proper installation.</p>",
+            "button_label": "LEARN MORE",
+            "button_link": "/blogs/news/before-first-use",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "medium",
+            "btn_cl": "primary",
+            "button_effect": "fade"
+          }
+        },
+        "bl_hot_2": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/20251127174059_319_245_5d6ac311-1095-4600-a6bd-cc2a9a1489f0.png",
+            "sub_title": "",
+            "title": "Warm Thanksgiving Recipes for Cozy Gathering",
+            "text": "<p>Gather your loved ones around a heartfelt Thanksgiving table. Simple steps let everyone share in the joy of cooking, turning your dinner into a warm celebration of gratitude and homemade comfort.</p>",
+            "button_label": "LEARN MORE",
+            "button_link": "/blogs/news/warm-thanksgiving-recipes-for-cozy-gathering",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "medium",
+            "btn_cl": "primary",
+            "button_effect": "fade"
+          }
+        },
+        "bl_hot_3": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/1_95c5b097-dc2b-4a72-8ae0-dfc02b81e76e.jpg",
+            "sub_title": "",
+            "title": "How to Use a Steam Iron for Everyday Garment Care",
+            "text": "<p>Learn how to use a steam iron step by step, from fabric care labels to steam settings, and keep everyday garments looking smooth and fresh.</p>",
+            "button_label": "LEARN MORE",
+            "button_link": "/blogs/news/how-to-use-a-steam-iron-for-everyday-garment-care",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "medium",
+            "btn_cl": "primary",
+            "button_effect": "fade"
+          }
+        },
+        "bl_hot_4": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "image": "shopify://shop_images/20251103175917_51517_111_f5ddb064-19bb-4846-a8a3-1658e61c3343.jpg",
+            "sub_title": "",
+            "title": "A Compact Powerhouse",
+            "text": "<p>Unlock the truth behind your food with Morphy Richards’ compact kitchen helper. Whether preparing family feasts or baby food, every step remains visible and trustworthy.</p>",
+            "button_label": "LEARN MORE",
+            "button_link": "/blogs/news/a-compact-powerhouse",
+            "open_link": "_blank",
+            "btn_icon": false,
+            "button_style": "default",
+            "btn_size": "medium",
+            "btn_cl": "primary",
+            "button_effect": "fade"
+          }
+        }
+      },
+      "block_order": [
+        "bl_hot_1",
+        "bl_hot_2",
+        "bl_hot_3",
+        "bl_hot_4"
+      ],
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-start",
+        "top_heading": "This Week's Hot Reads",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "text_align": "start",
+        "pos_text": "default",
+        "fs_title": 20,
+        "fs_text": 14,
+        "fs_title_mb": 17,
+        "fs_text_mb": 12,
+        "image_ratio": "rationt",
+        "image_size": "cover",
+        "image_position": "8",
+        "img_effect": "none",
+        "b_effect": "none",
+        "layout_des": "1",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "loop": false,
+        "au_time": 0,
+        "au_hover": true,
+        "nav_btn": false,
+        "btn_vi": "always",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "primary",
+        "btn_size": "medium",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "primary",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,70px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,50px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "influencer_videos": {
+      "type": "mr-influencer-videos",
+      "blocks": {
+        "video_1": {
+          "type": "video",
+          "settings": {
+            "poster_url": "",
+            "video_url": "https://cdn.shopify.com/videos/c/o/v/1074faf29c2647ed8f709f22fa3c9d3a.mp4"
+          }
+        },
+        "video_ViCDf8": {
+          "type": "video",
+          "settings": {
+            "poster_url": "",
+            "video_url": "https://cdn.shopify.com/videos/c/vp/548e85ce30644f8e8857b469f3ff1029/548e85ce30644f8e8857b469f3ff1029.HD-720p-3.0Mbps-101841305.mp4"
+          }
+        },
+        "video_3": {
+          "type": "video",
+          "settings": {
+            "poster_url": "",
+            "video_url": "https://cdn.shopify.com/videos/c/vp/c7e6547395e84dd0af49e8be0a4615b3/c7e6547395e84dd0af49e8be0a4615b3.HD-720p-3.0Mbps-101841332.mp4"
+          }
+        },
+        "video_5": {
+          "type": "video",
+          "settings": {
+            "poster_url": "",
+            "video_url": "https://cdn.shopify.com/videos/c/vp/7f320f6348284069ba2fa97d8345dcbc/7f320f6348284069ba2fa97d8345dcbc.HD-720p-1.6Mbps-101841352.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "video_1",
+        "video_ViCDf8",
+        "video_3",
+        "video_5"
+      ],
+      "settings": {
+        "heading": "Real Life, Real Inspiration",
+        "subheading": "See how creators bring Morphy Richards into their everyday homes"
+      }
+    },
+    "home_blog": {
+      "type": "blog-post",
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-start",
+        "top_heading": "This Week's Hot Reads",
+        "bt_lb": "Button label",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "blog": "news",
+        "post_des": "1",
+        "show_cate": false,
+        "show_tags": false,
+        "show_cnt": true,
+        "show_au": false,
+        "show_dt": true,
+        "show_cm": false,
+        "show_rm": false,
+        "show_irm": true,
+        "date": "date",
+        "content_align": "t4s-text-start",
+        "limit": 4,
+        "img_effect": "zoom",
+        "b_effect": "none",
+        "image_ratio": "ratio4_3",
+        "image_size": "cover",
+        "image_position": "8",
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": true,
+        "au_time": 0,
+        "au_hover": true,
+        "nav_btn": false,
+        "btn_vi": "hover",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": false,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "use_pagination": "none",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "dark",
+        "button_effect": "default",
+        "btn_pos": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "home_faq": {
+      "type": "accordion",
+      "blocks": {
+        "faq_1": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Does the S1 Pro need a window or exhaust hose?",
+            "content": "<p>No. The S1 Pro is a ductless portable air conditioner, so it does not need a window kit, exhaust hose or permanent installation. Place it in the room and start cooling.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Do I need to drain the water tank?",
+            "content": "<p>In humid conditions the unit collects condensation. When the tank is full, the display will alert you. Switch the unit off, remove the tank and empty it, then reinstall it before use.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "What size room is it designed for?",
+            "content": "<p>Cooling performance depends on room size, insulation, sun exposure and the number of occupants. Please refer to the specifications on the product page and the Amazon US listing for the recommended room size.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "How do I set it up?",
+            "content": "<p>Unpack the unit, install the water tank, plug it in and use the touchscreen to select a mode. No tools or window installation are required.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "accor_item",
+          "settings": {
+            "icon": "none",
+            "title": "Where can I buy the S1 Pro and get after-sales support?",
+            "content": "<p>The S1 Pro is available on Amazon US. For order, delivery, warranty and return questions, please use the Amazon customer service channel. You can also contact our support team from the Contact page.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "top_heading": "Frequently Asked Questions",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "accor_des": "1",
+        "title_cl": "#222222",
+        "bg_title_cl": "#f6f6f8",
+        "title_active_cl": "#000000",
+        "bg_title_active_cl": "#f6f6f8",
+        "content_cl": "#878787",
+        "bg_content_cl": "#ffffff",
+        "content_align": "t4s-text-start",
+        "auto_active": true,
+        "layout": "t4s-container-wrap",
+        "custom_width": 1000,
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "home_products": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-start",
+        "top_heading": "Shop the S1 Series",
+        "icon_heading": "las la-gem",
+        "top_subheading": "",
+        "tophead_mb": 30,
+        "head_btn_label": "View All",
+        "head_btn_url": "/collections/portable-air-conditioners",
+        "head_btn_icon": false,
+        "head_btn_style": "default",
+        "head_btn_size": "medium",
+        "head_btn_cl": "dark",
+        "head_btn_effect": "default",
+        "head_btn_hidden_mb": false,
+        "collection": "portable-air-conditioners",
+        "product_des": "1",
+        "show_vendor": false,
+        "use_cdt": false,
+        "image_ratio": "ratio1_1",
+        "image_size": "cover",
+        "image_position": "8",
+        "content_align": "default",
+        "limit": 4,
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "space_h_item": "30",
+        "space_v_item": "30",
+        "space_h_item_mb": "10",
+        "space_v_item_mb": "10",
+        "layout_des": "2",
+        "loop": false,
+        "au_time": 0,
+        "au_hover": true,
+        "center_slide": false,
+        "nav_btn": false,
+        "btns_pos": "default",
+        "btn_vi": "hover",
+        "btn_owl": "default",
+        "btn_shape": "none",
+        "btn_cl": "dark",
+        "btn_size": "small",
+        "btn_hidden_mobile": true,
+        "nav_dot": true,
+        "dot_owl": "default",
+        "dots_cl": "dark",
+        "dots_round": true,
+        "dots_space": 10,
+        "dots_hidden_mobile": false,
+        "use_pagination": "none",
+        "enable_bar_lm": true,
+        "btn_icon": false,
+        "button_style": "default",
+        "btns_size": "large",
+        "btns_cl": "dark",
+        "button_effect": "default",
+        "btn_pos": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,-20px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,-10px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "background_video_9zpn3X": {
+      "type": "background_video",
+      "blocks": {
+        "acaafc05-9a3b-439f-aa0c-7114b54d92de": {
+          "type": "custom_text",
+          "settings": {
+            "text": "First Ductless Portable \n <br> Air Conditioner",
+            "remove_br_tag": false,
+            "tag": "h3",
+            "fontf": "3",
+            "text_cl": "#ffffff",
+            "text_fs": 56,
+            "text_lh": 58,
+            "text_fw": 600,
+            "text_ls": 0,
+            "text_mgb": 20,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 35,
+            "text_lh_mb": 0,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 15,
+            "animation": "fadeInDown"
+          }
+        },
+        "24cd2232-f4c3-40ec-ad2a-09ee545d420b": {
+          "type": "custom_text",
+          "settings": {
+            "text": "No Heat, No Duct | Instant Cooling | <br>Cool Wider & Further | 3-in-1, AC, <br>Dehumidifier & Fan",
+            "remove_br_tag": false,
+            "tag": "p",
+            "fontf": "inherit",
+            "text_cl": "#ffffff",
+            "text_fs": 20,
+            "text_lh": 30,
+            "text_fw": 500,
+            "text_ls": 0,
+            "text_mgb": 40,
+            "font_italic": false,
+            "text_shadow": false,
+            "hidden_mobile": false,
+            "text_fs_mb": 12,
+            "text_lh_mb": 20,
+            "text_ls_mb": 0,
+            "text_mgb_mobile": 40,
+            "animation": "fadeInUp"
+          }
+        },
+        "390cb6f8-c5fc-44ed-badf-074a03818e5b": {
+          "type": "custom_button",
+          "settings": {
+            "button_text": "LEARN MORE",
+            "button_link": "/products/s1-pro",
+            "target_link": "_self",
+            "fontf": "1",
+            "button_icon_w": 0,
+            "button_style": "default",
+            "button_effect": "sweep-to-top",
+            "pri_cl": "#ec0101",
+            "second_cl": "#ffffff",
+            "pri_cl_hover": "#ffffff",
+            "second_cl_hover": "#222222",
+            "fsbutton": 14,
+            "fwbutton": 500,
+            "button_ls": 0,
+            "button_mh": 40,
+            "button_bdr": 4,
+            "button_pd_lr": 32,
+            "button_mgb": 0,
+            "hidden_mobile": false,
+            "button_icon_w_mb": 0,
+            "fsbutton_mb": 12,
+            "button_mh_mb": 36,
+            "button_pd_lr_mb": 22,
+            "button_ls_mb": 0,
+            "button_mgb_mb": 0,
+            "animation": "fadeInUp"
+          }
+        }
+      },
+      "block_order": [
+        "acaafc05-9a3b-439f-aa0c-7114b54d92de",
+        "24cd2232-f4c3-40ec-ad2a-09ee545d420b",
+        "390cb6f8-c5fc-44ed-badf-074a03818e5b"
+      ],
+      "disabled": true,
+      "settings": {
+        "se_height": "t4s_ratio_cuspx",
+        "custom_dk": true,
+        "height_dk": 760,
+        "custom_tb": true,
+        "height_tb": 750,
+        "custom_mb": true,
+        "height_mb": 650,
+        "image": "shopify://shop_images/MR2_banner01_035e3257-23b3-40dc-9134-d155188a8fdc.jpg",
+        "source": "3",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "file_link": "https://cdn.shopify.com/s/files/1/0610/5209/2628/files/Share_your_brand_story_by_adding_a_video_to_your_store.mp4?v=1641630446",
+        "text_align": "start",
+        "text_align_mb": "start",
+        "content_width": "auto",
+        "cv_pos": 50,
+        "ch_pos": 15,
+        "cv_pos_mb": 85,
+        "ch_pos_mb": 28,
+        "bg_overlay": "#000000",
+        "bg_opacity": 0,
+        "bg_content_cl": "#ffffff",
+        "bg_content_op": 0,
+        "content_pd_tb": 15,
+        "content_pd_lr": 15,
+        "content_pd_tb_mb": 10,
+        "content_pd_lr_mb": 10,
+        "border_bl": false,
+        "br_color": "#222222",
+        "br_bg": "#ffffff",
+        "br_opacity": 50,
+        "br_style": "solid",
+        "br_pd": 20,
+        "br_pd_mb": 10,
+        "time_animation": 1,
+        "animation_delay": 40,
+        "layout": "t4s-container-fluid",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,50px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,30px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": "top_big_banner{}\ntop_big_banner1{}"
+      }
+    },
+    "tabs_collections_products_w7ag7t": {
+      "type": "tabs-collections-products",
+      "blocks": {
+        "tab_item_collection_PqK4Yk": {
+          "type": "tab_item_collection",
+          "settings": {
+            "title": "Portable Air Conditioners",
+            "collection_list": [
+              "portable-air-conditioners"
+            ],
+            "collection_des": "7",
+            "title_cl": "#ffffff",
+            "title_cl_hover": "#ffffff",
+            "subtitle_cl": "#878787",
+            "count_cl": "#222222",
+            "border_cl": "#e5e5e5",
+            "collection_subtitle": "Products",
+            "open_link": "_self",
+            "source": "image",
+            "space_bottom": 20,
+            "space_bottom_mb": 10,
+            "border": false,
+            "item_pd": 0,
+            "item_rd": 0,
+            "img_effect": "none",
+            "b_effect": "none",
+            "image_ratio": "ratio1_1",
             "image_size": "cover",
             "image_position": "8",
+            "layout_des": "2",
+            "col_dk": "6",
+            "col_tb": "5",
+            "col_mb": "3",
+            "space_h_item": "10",
+            "space_v_item": "10",
+            "space_h_item_mb": "10",
+            "space_v_item_mb": "10",
             "loop": true,
-            "au_time": 5,
+            "au_time": 0,
             "au_hover": true,
-            "nav_btn": false,
-            "btn_vi": "hover",
-            "btn_owl": "default",
+            "nav_btn": true,
+            "btn_vi": "always",
+            "btn_owl": "outline",
             "btn_shape": "none",
-            "btn_cl": "dark",
+            "btn_cl": "primary",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": true,
+            "dot_owl": "elessi",
+            "dots_cl": "primary",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "tab_item_collection_PqK4Yk"
+      ],
+      "disabled": true,
+      "settings": {
+        "top_heading": "Shop the S1 Series",
+        "tophead_mb": 30,
+        "item_cl": "#000000",
+        "item_cl_active": "#ec0101",
+        "item_bg_active": "#ec0101",
+        "space_between": 30,
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": "80px,,100px,",
+        "pd": ",,30px,",
+        "mg_tb": ",,50px,",
+        "pd_tb": ",,50px,",
+        "mg_mb": "50px,,50px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": "collection_product_tabs{}"
+      }
+    },
+    "tabs_collection_9NjXLd": {
+      "type": "tabs-collection",
+      "blocks": {
+        "tab_item_mnLzLk": {
+          "type": "tab_item",
+          "settings": {
+            "title": "All products",
+            "icon_title": "",
+            "collection": "creative",
+            "product_des": "11",
+            "show_vendor": false,
+            "use_cdt": false,
+            "image_ratio": "ratio1_1",
+            "image_size": "cover",
+            "image_position": "8",
+            "content_align": "center",
+            "limit": 12,
+            "col_dk": "6",
+            "col_tb": "3",
+            "col_mb": "3",
+            "space_h_item": "10",
+            "space_v_item": "10",
+            "space_h_item_mb": "10",
+            "space_v_item_mb": "10",
+            "layout_des": "1",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": true,
+            "btns_pos": "default",
+            "btn_vi": "always",
+            "btn_owl": "simple",
+            "btn_shape": "none",
+            "btn_cl": "primary",
             "btn_size": "small",
             "btn_hidden_mobile": true,
             "nav_dot": false,
@@ -1381,60 +1839,211 @@
             "dots_cl": "dark",
             "dots_round": true,
             "dots_space": 10,
-            "dots_hidden_mobile": false
-          }
-        },
-        "bl_text_tdqwCt": {
-          "type": "bl_text",
-          "settings": {
-            "col_dk": "6",
-            "col_tb": "6",
-            "text_size": "30,15",
-            "txt_align": "start",
-            "sub_heading": "",
-            "heading": "Morphy Richards Showcases 90 Years of Smart Ideas at IFA Berlin 2026",
-            "text": "<p>Morphy Richards displays its latest appliance innovations at IFA Berlin 2026, celebrating 90 years of design heritage and smart ideas for modern living.</p>",
-            "subhd_color": "#000000",
-            "hd_color": "#000000",
-            "des_color": "#000000",
-            "use_shadow": false,
-            "button_label": "LEARN MORE",
-            "button_link": "/blogs/news/morphy-richards-showcases-90-years-of-smart-ideas-at-ifa-berlin-2026",
-            "open_link": "_blank",
+            "dots_hidden_mobile": false,
+            "use_pagination": "none",
+            "enable_bar_lm": true,
             "btn_icon": false,
             "button_style": "default",
-            "btn_size": "large",
-            "btn_cl": "custom1",
-            "button_effect": "sweep-to-top"
+            "btns_size": "large",
+            "btns_cl": "dark",
+            "button_effect": "default",
+            "btn_pos": "t4s-text-center"
+          }
+        },
+        "tab_item_CKDHDX": {
+          "type": "tab_item",
+          "settings": {
+            "title": "New&Hot",
+            "icon_title": "",
+            "collection": "classic",
+            "product_des": "11",
+            "show_vendor": false,
+            "use_cdt": false,
+            "image_ratio": "ratio1_1",
+            "image_size": "cover",
+            "image_position": "8",
+            "content_align": "center",
+            "limit": 12,
+            "col_dk": "6",
+            "col_tb": "3",
+            "col_mb": "3",
+            "space_h_item": "10",
+            "space_v_item": "10",
+            "space_h_item_mb": "10",
+            "space_v_item_mb": "10",
+            "layout_des": "1",
+            "loop": true,
+            "au_time": 0,
+            "au_hover": true,
+            "nav_btn": true,
+            "btns_pos": "default",
+            "btn_vi": "always",
+            "btn_owl": "simple",
+            "btn_shape": "none",
+            "btn_cl": "primary",
+            "btn_size": "small",
+            "btn_hidden_mobile": true,
+            "nav_dot": false,
+            "dot_owl": "default",
+            "dots_cl": "dark",
+            "dots_round": true,
+            "dots_space": 10,
+            "dots_hidden_mobile": false,
+            "use_pagination": "none",
+            "enable_bar_lm": true,
+            "btn_icon": false,
+            "button_style": "default",
+            "btns_size": "large",
+            "btns_cl": "dark",
+            "button_effect": "default",
+            "btn_pos": "t4s-text-center"
           }
         }
       },
       "block_order": [
-        "bl_image_eEfeVc",
-        "bl_text_tdqwCt"
+        "tab_item_mnLzLk",
+        "tab_item_CKDHDX"
       ],
+      "disabled": true,
       "settings": {
         "design_heading": "1",
-        "heading_align": "t4s-text-start",
-        "top_heading": "Latest Updates",
+        "heading_align": "t4s-text-center",
+        "top_heading": "",
         "icon_heading": "las la-gem",
         "top_subheading": "",
         "tophead_mb": 30,
-        "space_h_item": "0",
-        "space_v_item": "0",
-        "space_h_item_mb": "0",
-        "space_v_item_mb": "0",
+        "tabs_des": "base",
+        "tabs_border": "solid",
+        "item_rounded": false,
+        "item_cl": "#222222",
+        "item_bg": "",
+        "item_cl_active": "#ec0101",
+        "item_bg_active": "#56cfe1",
+        "space_between": 40,
+        "tabs_pos": "center",
+        "tabslist_mb": 40,
         "layout": "t4s-container-wrap",
-        "cl_bg": "rgba(0,0,0,0)",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,150px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,100px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": "collection_tabs{}"
+      }
+    },
+    "video_featured_37rtG7": {
+      "type": "video_featured",
+      "disabled": true,
+      "settings": {
+        "se_height": "t4s_ratio16_9",
+        "custom_dk": true,
+        "height_dk": 600,
+        "custom_tb": true,
+        "height_tb": 400,
+        "custom_mb": true,
+        "height_mb": 250,
+        "source": "2",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "au_video": false,
+        "loop_video": true,
+        "bg_overlay": "#000000",
+        "bg_opacity": 0,
+        "layout": "t4s-se-container",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,70px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,60px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "top_heading_mDBqdn": {
+      "type": "top_heading",
+      "blocks": {
+        "bl_heading_TkGVUT": {
+          "type": "bl_heading",
+          "settings": {
+            "top_heading": "Over 80 Years of Smart Ideas"
+          }
+        },
+        "bl_subheading_8r9P76": {
+          "type": "bl_subheading",
+          "settings": {
+            "top_subheading": "The unwavering commitmentto adding smart ideas to kitchens and daily life enables thecreation of<br> small appliances that simply make things better.<br><br><br class=\"pc\">"
+          }
+        },
+        "custom_button_RLXWnq": {
+          "type": "custom_button",
+          "settings": {
+            "button_label": "LEARN MORE",
+            "button_link": "/pages/about-us",
+            "open_link": "_self",
+            "btn_icon": false,
+            "button_style": "outline",
+            "btn_size": "large",
+            "btn_cl": "primary",
+            "button_effect": "default"
+          }
+        }
+      },
+      "block_order": [
+        "bl_heading_TkGVUT",
+        "bl_subheading_8r9P76",
+        "custom_button_RLXWnq"
+      ],
+      "disabled": true,
+      "settings": {
+        "design_heading": "1",
+        "heading_align": "t4s-text-center",
+        "layout": "t4s-container-wrap",
+        "cl_bg": "",
         "cl_bg_gradient": "",
         "mg": ",,50px,",
         "pd": "",
         "mg_tb": "",
         "pd_tb": "",
-        "mg_mb": ",,20px,",
+        "mg_mb": ",,30px,",
         "pd_mb": "",
-        "use_cus_css": true,
-        "code_cus_css": "latest_updates{}\nimage_with_text{}"
+        "use_cus_css": false,
+        "code_cus_css": ""
+      }
+    },
+    "video_featured_MBahgy": {
+      "type": "video_featured",
+      "disabled": true,
+      "settings": {
+        "se_height": "t4s_ratio16_9",
+        "custom_dk": true,
+        "height_dk": 600,
+        "custom_tb": true,
+        "height_tb": 400,
+        "custom_mb": true,
+        "height_mb": 250,
+        "source": "2",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "au_video": false,
+        "loop_video": true,
+        "bg_overlay": "#000000",
+        "bg_opacity": 0,
+        "layout": "t4s-se-container",
+        "cl_bg": "",
+        "cl_bg_gradient": "",
+        "mg": ",,100px,",
+        "pd": "",
+        "mg_tb": "",
+        "pd_tb": "",
+        "mg_mb": ",,100px,",
+        "pd_mb": "",
+        "use_cus_css": false,
+        "code_cus_css": ""
       }
     },
     "image_text_pDriCb": {
@@ -1478,6 +2087,7 @@
             "txt_align": "start",
             "sub_heading": "",
             "heading": "From Legacy to Innovation: Morphy Richards Refreshes at IFA 2025",
+            "font_size_heading": 44,
             "text": "<p>At IFA 2025, Morphy Richards showcased its flagship S1 Ultra 5-in-1, award-winning Fusion set, and smart home innovations—highlighting British craftsmanship and future-ready design. </p>",
             "subhd_color": "#000000",
             "hd_color": "#000000",
@@ -1700,515 +2310,6 @@
         "pd_mb": "",
         "use_cus_css": false,
         "code_cus_css": "new_events_list{}"
-      }
-    },
-    "logo_list_WgBNfh": {
-      "type": "logo_list",
-      "blocks": {
-        "logo_item_bbc": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/ln1_3x_a3582c21-585f-4d90-a8a6-6236a959b270.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_times": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/ln2_3x_3d5477ee-46d0-48a8-88d4-0029041f6a92.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_yahoo": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/In3_3x_b216ec6f-8631-4153-8627-8d6eecf40d53.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_nyt": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/In4_3x_fa6fda66-1f02-4e04-bda6-4154b04397dc.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_wsj": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/In5_3x_967d122b-6339-4ee0-ad4c-ab9344d1b9b7.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_bloomberg": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/In6_3x_286cb841-1dc4-44dc-b33e-4135bb76ca14.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_cbs": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/In7_3x_8f2c59b6-d5a7-480b-b623-330adccb2da5.jpg",
-            "url": ""
-          }
-        },
-        "logo_item_J9VYWg": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/apnews.png",
-            "url": ""
-          }
-        },
-        "logo_item_nzqrUn": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/wallstreet_Online.png",
-            "url": ""
-          }
-        },
-        "logo_item_dTfLDD": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/Lavanguardia.png",
-            "url": ""
-          }
-        },
-        "logo_item_bFG9Qa": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/Vietnam.png",
-            "url": ""
-          }
-        },
-        "logo_item_4GHfwr": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/1_6834ffe4-3d68-4a39-91b0-08eda656aa6a.png",
-            "url": ""
-          }
-        },
-        "logo_item_zMKNf7": {
-          "type": "logo_item",
-          "settings": {
-            "image": "shopify://shop_images/The_Strait_Times.png",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "logo_item_bbc",
-        "logo_item_times",
-        "logo_item_yahoo",
-        "logo_item_nyt",
-        "logo_item_wsj",
-        "logo_item_bloomberg",
-        "logo_item_cbs",
-        "logo_item_J9VYWg",
-        "logo_item_nzqrUn",
-        "logo_item_dTfLDD",
-        "logo_item_bFG9Qa",
-        "logo_item_4GHfwr",
-        "logo_item_zMKNf7"
-      ],
-      "name": "Logo list",
-      "settings": {
-        "design_heading": "1",
-        "heading_align": "t4s-text-start",
-        "top_heading": "Latest News and Insights",
-        "icon_heading": "las la-gem",
-        "top_subheading": "",
-        "tophead_mb": 30,
-        "img_effect": "none",
-        "b_effect": "none",
-        "open_link": "_blank",
-        "layout_des": "2",
-        "click_image": "data-goto",
-        "nav_thumbs": false,
-        "col_dk": "7",
-        "col_tb": "7",
-        "col_mb": "3",
-        "space_item": "30",
-        "space_item_mb": "30",
-        "loop": true,
-        "au_time": 3,
-        "au_hover": true,
-        "nav_btn": false,
-        "btn_vi": "always",
-        "btn_owl": "outline",
-        "btn_shape": "none",
-        "btn_cl": "primary",
-        "btn_size": "small",
-        "btn_hidden_mobile": false,
-        "nav_dot": true,
-        "dot_owl": "default",
-        "dots_cl": "primary",
-        "dots_round": true,
-        "dots_space": 10,
-        "dots_hidden_mobile": false,
-        "layout": "t4s-container-wrap",
-        "cl_bg": "",
-        "cl_bg_gradient": "",
-        "mg": ",,70px,",
-        "pd": "",
-        "mg_tb": "",
-        "pd_tb": "",
-        "mg_mb": ",,50px,",
-        "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": "latest_news_and_insights{}\nslider_show_half{}"
-      }
-    },
-    "home_advantages": {
-      "type": "custom-html",
-      "settings": {
-        "code": "<section class=\"mr-adv\">\n  <div class=\"t4s-container\">\n    <div class=\"mr-adv__grid\">\n      <a class=\"mr-adv__item\" href=\"/products/ductless-portable-air-conditioner-s1-pro\">\n        <div class=\"mr-adv__icon\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M13 34c-4-2-6-6-6-10 0-7 6-12 13-12 3 0 6 1 8 3\"/><path d=\"M35 14c4 2 6 6 6 10 0 7-6 12-13 12-3 0-6-1-8-3\"/><path d=\"M8 8l32 32\"/></svg></div>\n        <h3>Hose-Free Design</h3>\n        <p>Designed to operate without a conventional exhaust hose.</p>\n      </a>\n      <a class=\"mr-adv__item\" href=\"/products/ductless-portable-air-conditioner-s1-pro\">\n        <div class=\"mr-adv__icon\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M24 6v36M8 15l32 18M40 15 8 33\"/><path d=\"M24 6l-4 5M24 6l4 5M24 42l-4-5M24 42l4-5\"/></svg></div>\n        <h3>3-in-1 Functionality</h3>\n        <p>Cooling, fan and dehumidifier modes in one unit.</p>\n      </a>\n      <a class=\"mr-adv__item\" href=\"/products/ductless-portable-air-conditioner-s1-pro\">\n        <div class=\"mr-adv__icon\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"12\" y=\"8\" width=\"24\" height=\"26\" rx=\"3\"/><circle cx=\"18\" cy=\"40\" r=\"3\"/><circle cx=\"30\" cy=\"40\" r=\"3\"/><path d=\"M18 18h12M18 24h8\"/></svg></div>\n        <h3>Portable Design</h3>\n        <p>Built-in wheels make repositioning easier.</p>\n      </a>\n    </div>\n  </div>\n</section>",
-        "layout": "t4s-container-fluid",
-        "mg": ",,50px,",
-        "mg_mb": ",,40px,"
-      }
-    },
-    "home_blog": {
-      "type": "blog-post",
-      "disabled": true,
-      "settings": {
-        "design_heading": "1",
-        "heading_align": "t4s-text-start",
-        "top_heading": "This Week's Hot Reads",
-        "tophead_mb": 30,
-        "blog": "news",
-        "show_cate": false,
-        "show_tags": false,
-        "show_cnt": true,
-        "show_au": false,
-        "show_dt": true,
-        "show_cm": false,
-        "show_rm": false,
-        "show_irm": true,
-        "date": "date",
-        "limit": 4,
-        "img_effect": "zoom",
-        "image_ratio": "ratio4_3",
-        "image_size": "cover",
-        "col_dk": "4",
-        "col_tb": "2",
-        "col_mb": "1",
-        "use_pagination": "none",
-        "layout": "t4s-container-wrap",
-        "mg": ",,50px,",
-        "mg_mb": ",,30px,"
-      }
-    },
-    "home_faq": {
-      "type": "accordion",
-      "blocks": {
-        "faq_1": {
-          "type": "accor_item",
-          "settings": {
-            "icon": "none",
-            "title": "Does the S1 Pro need a window or exhaust hose?",
-            "content": "<p>No. The S1 Pro is a ductless portable air conditioner, so it does not need a window kit, exhaust hose or permanent installation. Place it in the room and start cooling.</p>"
-          }
-        },
-        "faq_2": {
-          "type": "accor_item",
-          "settings": {
-            "icon": "none",
-            "title": "Do I need to drain the water tank?",
-            "content": "<p>In humid conditions the unit collects condensation. When the tank is full, the display will alert you. Switch the unit off, remove the tank and empty it, then reinstall it before use.</p>"
-          }
-        },
-        "faq_3": {
-          "type": "accor_item",
-          "settings": {
-            "icon": "none",
-            "title": "What size room is it designed for?",
-            "content": "<p>Cooling performance depends on room size, insulation, sun exposure and the number of occupants. Please refer to the specifications on the product page and the Amazon US listing for the recommended room size.</p>"
-          }
-        },
-        "faq_4": {
-          "type": "accor_item",
-          "settings": {
-            "icon": "none",
-            "title": "How do I set it up?",
-            "content": "<p>Unpack the unit, install the water tank, plug it in and use the touchscreen to select a mode. No tools or window installation are required.</p>"
-          }
-        },
-        "faq_5": {
-          "type": "accor_item",
-          "settings": {
-            "icon": "none",
-            "title": "Where can I buy the S1 Pro and get after-sales support?",
-            "content": "<p>The S1 Pro is available on Amazon US. For order, delivery, warranty and return questions, please use the Amazon customer service channel. You can also contact our support team from the Contact page.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "faq_1",
-        "faq_2",
-        "faq_3",
-        "faq_4",
-        "faq_5"
-      ],
-      "disabled": true,
-      "settings": {
-        "top_heading": "Frequently Asked Questions",
-        "layout": "t4s-container-wrap",
-        "mg": ",,50px,",
-        "mg_mb": ",,30px,"
-      }
-    },
-    "home_s1_spotlight": {
-      "type": "custom-html",
-      "disabled": true,
-      "settings": {
-        "code": "<section class=\"mr-s1\">\n  <div class=\"t4s-container\">\n    <div class=\"mr-s1__grid\">\n      <div class=\"mr-s1__copy\">\n        <p class=\"mr-s1__eyebrow\">S1 Series</p>\n        <h2 class=\"mr-s1__title\">Shop the S1 Series</h2>\n        <p class=\"mr-s1__desc\">Ductless, portable comfort with 3-in-1 cooling, dehumidifying and air circulation. No window kit, no permanent installation &mdash; just roll it in and press start.</p>\n        <ul class=\"mr-s1__list\">\n          <li>No hose or window required</li>\n          <li>3-in-1 cool, dehumidify and circulate</li>\n          <li>Smart touchscreen control</li>\n        </ul>\n        <a class=\"mr-s1__btn\" href=\"/collections/portable-air-conditioners\">Explore the collection</a>\n      </div>\n      <a class=\"mr-s1__media\" href=\"/collections/portable-air-conditioners\" aria-label=\"Shop the S1 Series\">\n        <img src=\"https://cdn.shopify.com/s/files/1/1041/9005/0669/files/1_53dd85ce-c9a9-4f5c-be44-8db183b15b9b.png?v=1794800751\" alt=\"Morphy Richards S1 Pro ductless portable air conditioner\" width=\"853\" height=\"1280\" loading=\"lazy\">\n      </a>\n    </div>\n  </div>\n</section>",
-        "layout": "t4s-container-fluid",
-        "mg": ",,0px,",
-        "mg_mb": ",,0px,"
-      }
-    },
-    "home_products": {
-      "type": "featured-collection",
-      "disabled": true,
-      "settings": {
-        "design_heading": "1",
-        "heading_align": "t4s-text-start",
-        "top_heading": "Shop the S1 Series",
-        "tophead_mb": 30,
-        "head_btn_label": "View All",
-        "head_btn_url": "/collections/portable-air-conditioners",
-        "head_btn_size": "medium",
-        "head_btn_cl": "dark",
-        "head_btn_effect": "default",
-        "collection": "portable-air-conditioners",
-        "product_des": "1",
-        "show_vendor": false,
-        "image_ratio": "ratio1_1",
-        "image_size": "cover",
-        "image_position": "8",
-        "content_align": "default",
-        "limit": 4,
-        "col_dk": "4",
-        "col_tb": "2",
-        "col_mb": "1",
-        "space_h_item": "30",
-        "space_v_item": "30",
-        "space_h_item_mb": "10",
-        "space_v_item_mb": "10",
-        "layout_des": "2",
-        "loop": false,
-        "nav_btn": false,
-        "nav_dot": true,
-        "use_pagination": "none",
-        "layout": "t4s-container-wrap",
-        "mg": ",,-20px,",
-        "mg_mb": ",,-10px,"
-      }
-    },
-    "home_hot_reads": {
-      "type": "feature_columns",
-      "blocks": {
-        "bl_hot_1": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/4_13_2025_16_6eec17c2-28d7-41bc-8e08-1d5789a1f75b.jpg",
-            "title": "How to Set Up Your Ductless Portable AC Before First Use",
-            "text": "<p>To ensure you unlock its full potential and enjoy a seamless experience from the very start, please take a few moments to familiarize yourself with the following setup and safety guidelines. Your journey to perfect home climate control begins with proper installation.</p>",
-            "button_label": "LEARN MORE",
-            "button_link": "/blogs/news/before-first-use",
-            "open_link": "_blank",
-            "btn_icon": false,
-            "btn_size": "medium",
-            "btn_cl": "primary",
-            "button_effect": "fade"
-          }
-        },
-        "bl_hot_2": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/20251127174059_319_245_5d6ac311-1095-4600-a6bd-cc2a9a1489f0.png",
-            "title": "Warm Thanksgiving Recipes for Cozy Gathering",
-            "text": "<p>Gather your loved ones around a heartfelt Thanksgiving table. Simple steps let everyone share in the joy of cooking, turning your dinner into a warm celebration of gratitude and homemade comfort.</p>",
-            "button_label": "LEARN MORE",
-            "button_link": "/blogs/news/warm-thanksgiving-recipes-for-cozy-gathering",
-            "open_link": "_blank",
-            "btn_icon": false,
-            "btn_size": "medium",
-            "btn_cl": "primary",
-            "button_effect": "fade"
-          }
-        },
-        "bl_hot_3": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/1_95c5b097-dc2b-4a72-8ae0-dfc02b81e76e.jpg",
-            "title": "How to Use a Steam Iron for Everyday Garment Care",
-            "text": "<p>Learn how to use a steam iron step by step, from fabric care labels to steam settings, and keep everyday garments looking smooth and fresh.</p>",
-            "button_label": "LEARN MORE",
-            "button_link": "/blogs/news/how-to-use-a-steam-iron-for-everyday-garment-care",
-            "open_link": "_blank",
-            "btn_icon": false,
-            "btn_size": "medium",
-            "btn_cl": "primary",
-            "button_effect": "fade"
-          }
-        },
-        "bl_hot_4": {
-          "type": "text_block",
-          "settings": {
-            "enable_image": true,
-            "image": "shopify://shop_images/20251103175917_51517_111_f5ddb064-19bb-4846-a8a3-1658e61c3343.jpg",
-            "title": "A Compact Powerhouse",
-            "text": "<p>Unlock the truth behind your food with Morphy Richards’ compact kitchen helper. Whether preparing family feasts or baby food, every step remains visible and trustworthy.</p>",
-            "button_label": "LEARN MORE",
-            "button_link": "/blogs/news/a-compact-powerhouse",
-            "open_link": "_blank",
-            "btn_icon": false,
-            "btn_size": "medium",
-            "btn_cl": "primary",
-            "button_effect": "fade"
-          }
-        }
-      },
-      "block_order": [
-        "bl_hot_1",
-        "bl_hot_2",
-        "bl_hot_3",
-        "bl_hot_4"
-      ],
-      "settings": {
-        "design_heading": "1",
-        "heading_align": "t4s-text-start",
-        "top_heading": "This Week's Hot Reads",
-        "icon_heading": "las la-gem",
-        "top_subheading": "",
-        "tophead_mb": 30,
-        "text_align": "start",
-        "pos_text": "default",
-        "fs_title": 20,
-        "fs_text": 14,
-        "fs_title_mb": 17,
-        "fs_text_mb": 12,
-        "image_ratio": "rationt",
-        "image_size": "cover",
-        "image_position": "8",
-        "img_effect": "none",
-        "b_effect": "none",
-        "layout_des": "1",
-        "space_h_item": "30",
-        "space_v_item": "30",
-        "space_h_item_mb": "10",
-        "space_v_item_mb": "10",
-        "col_dk": "4",
-        "col_tb": "2",
-        "col_mb": "1",
-        "loop": false,
-        "au_time": 0,
-        "au_hover": true,
-        "nav_btn": false,
-        "btn_vi": "always",
-        "btn_owl": "default",
-        "btn_shape": "none",
-        "btn_cl": "primary",
-        "btn_size": "medium",
-        "btn_hidden_mobile": true,
-        "nav_dot": false,
-        "dot_owl": "default",
-        "dots_cl": "primary",
-        "dots_round": true,
-        "dots_space": 10,
-        "dots_hidden_mobile": false,
-        "layout": "t4s-container-wrap",
-        "cl_bg": "",
-        "cl_bg_gradient": "",
-        "mg": ",,70px,",
-        "pd": "",
-        "mg_tb": "",
-        "pd_tb": "",
-        "mg_mb": ",,50px,",
-        "pd_mb": "",
-        "use_cus_css": false,
-        "code_cus_css": ""
-      }
-    },
-    "influencer_videos": {
-      "type": "mr-influencer-videos",
-      "blocks": {
-        "video_1": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/548e85ce30644f8e8857b469f3ff1029/548e85ce30644f8e8857b469f3ff1029.HD-720p-3.0Mbps-101841305.mp4"
-          }
-        },
-        "video_2": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/8ec9fc00c22a4e47a76b307d6e0d194a/8ec9fc00c22a4e47a76b307d6e0d194a.HD-720p-1.6Mbps-101841312.mp4"
-          }
-        },
-        "video_3": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/c7e6547395e84dd0af49e8be0a4615b3/c7e6547395e84dd0af49e8be0a4615b3.HD-720p-3.0Mbps-101841332.mp4"
-          }
-        },
-        "video_4": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/16d931143cae4c03b8745b5736094303/16d931143cae4c03b8745b5736094303.HD-720p-3.0Mbps-101841337.mp4"
-          }
-        },
-        "video_5": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/7f320f6348284069ba2fa97d8345dcbc/7f320f6348284069ba2fa97d8345dcbc.HD-720p-1.6Mbps-101841352.mp4"
-          }
-        },
-        "video_6": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/d2ef758ac58f437b94d580c0962364a5/d2ef758ac58f437b94d580c0962364a5.HD-720p-1.6Mbps-101841366.mp4"
-          }
-        },
-        "video_7": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/67df9d7653e54d4b9402f0d4d7928fa5/67df9d7653e54d4b9402f0d4d7928fa5.HD-720p-1.6Mbps-101841370.mp4"
-          }
-        },
-        "video_8": {
-          "type": "video",
-          "settings": {
-            "poster_url": "",
-            "video_url": "https://cdn.shopify.com/videos/c/vp/160d43483e7f4c069931d56de39855f3/160d43483e7f4c069931d56de39855f3.HD-720p-3.0Mbps-101841376.mp4"
-          }
-        }
-      },
-      "block_order": [
-        "video_1",
-        "video_2",
-        "video_3",
-        "video_4",
-        "video_5",
-        "video_6",
-        "video_7",
-        "video_8"
-      ],
-      "settings": {
-        "heading": "Real Life, Real Inspiration",
-        "subheading": "See how creators bring Morphy Richards into their everyday homes"
       }
     }
   },
