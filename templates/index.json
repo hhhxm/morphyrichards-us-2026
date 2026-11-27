@@ -1315,28 +1315,28 @@
         "video_1": {
           "type": "video",
           "settings": {
-            "poster_url": "",
+            "poster_url": "mr-influencer-new.jpg",
             "video_url": "https://cdn.shopify.com/videos/c/o/v/1074faf29c2647ed8f709f22fa3c9d3a.mp4"
           }
         },
         "video_ViCDf8": {
           "type": "video",
           "settings": {
-            "poster_url": "",
+            "poster_url": "mr-influencer-1.jpg",
             "video_url": "https://cdn.shopify.com/videos/c/vp/548e85ce30644f8e8857b469f3ff1029/548e85ce30644f8e8857b469f3ff1029.HD-720p-3.0Mbps-101841305.mp4"
           }
         },
         "video_3": {
           "type": "video",
           "settings": {
-            "poster_url": "",
+            "poster_url": "mr-influencer-3.jpg",
             "video_url": "https://cdn.shopify.com/videos/c/vp/c7e6547395e84dd0af49e8be0a4615b3/c7e6547395e84dd0af49e8be0a4615b3.HD-720p-3.0Mbps-101841332.mp4"
           }
         },
         "video_5": {
           "type": "video",
           "settings": {
-            "poster_url": "",
+            "poster_url": "mr-influencer-5.jpg",
             "video_url": "https://cdn.shopify.com/videos/c/vp/7f320f6348284069ba2fa97d8345dcbc/7f320f6348284069ba2fa97d8345dcbc.HD-720p-1.6Mbps-101841352.mp4"
           }
         }

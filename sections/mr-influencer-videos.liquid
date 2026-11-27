@@ -29,6 +29,11 @@
             {%- assign poster = block.settings.poster_url -%}
             {%- if poster == blank -%}
               {%- assign poster = 'mr-influencer-' | append: forloop.index | append: '.jpg' | asset_url -%}
+            {%- elsif poster contains '://' -%}
+              {%- comment -%}Absolute URL: keep as is.{%- endcomment -%}
+            {%- else -%}
+              {%- comment -%}Theme asset file name, e.g. mr-influencer-1.jpg.{%- endcomment -%}
+              {%- assign poster = poster | asset_url -%}
             {%- endif -%}
             <div
               class="mr-influencer__card"
