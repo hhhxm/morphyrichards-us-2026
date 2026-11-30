@@ -60,26 +60,9 @@
   height: 100%;
   stroke: #222;
   fill: none;
-  stroke-width: 1.4;
   stroke-linecap: round;
   stroke-linejoin: round;
   transition: stroke .2s ease
-}
-
-/* PNG icons are rendered as masks so the brand colour follows the item state */
-.mr-adv__icon-mask {
-  display: block;
-  width: 100%;
-  height: 100%;
-  background-color: #012169;
-  -webkit-mask: var(--mr-adv-icon) center / contain no-repeat;
-  mask: var(--mr-adv-icon) center / contain no-repeat;
-  transition: background-color .2s ease
-}
-
-.mr-adv__item:hover .mr-adv__icon-mask,
-.mr-adv__item:focus-visible .mr-adv__icon-mask {
-  background-color: #ec0101
 }
 
 .mr-adv__item h3 {
