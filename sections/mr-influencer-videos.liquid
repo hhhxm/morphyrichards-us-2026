@@ -58,8 +58,6 @@
             {%- assign poster = '' -%}
             {%- if block.settings.poster != blank -%}
               {%- assign poster = block.settings.poster | image_url: width: 700 -%}
-            {%- elsif block.settings.poster_asset != blank -%}
-              {%- assign poster = block.settings.poster_asset | asset_url -%}
             {%- else -%}
               {%- assign poster = 'mr-influencer-' | append: forloop.index | append: '.jpg' | asset_url -%}
             {%- endif -%}
@@ -178,26 +176,7 @@
           "type": "image_picker",
           "id": "poster",
           "label": "Cover image",
-          "info": "Optional. Shown before the video plays."
-        },
-        {
-          "type": "select",
-          "id": "poster_asset",
-          "label": "Built-in cover",
-          "default": "",
-          "options": [
-            { "value": "", "label": "Auto" },
-            { "value": "mr-influencer-1.jpg", "label": "Cover 1" },
-            { "value": "mr-influencer-2.jpg", "label": "Cover 2" },
-            { "value": "mr-influencer-3.jpg", "label": "Cover 3" },
-            { "value": "mr-influencer-4.jpg", "label": "Cover 4" },
-            { "value": "mr-influencer-5.jpg", "label": "Cover 5" },
-            { "value": "mr-influencer-6.jpg", "label": "Cover 6" },
-            { "value": "mr-influencer-7.jpg", "label": "Cover 7" },
-            { "value": "mr-influencer-8.jpg", "label": "Cover 8" },
-            { "value": "mr-influencer-new.jpg", "label": "Cover (new video)" }
-          ],
-          "info": "Used when no cover image is picked above."
+          "info": "Shown before the video plays. Pick or upload a 9:16 image."
         }
       ]
     }

@@ -1315,7 +1315,7 @@
         "video_1": {
           "type": "video",
           "settings": {
-            "poster_asset": "mr-influencer-new.jpg",
+            "poster": "shopify://shop_images/mr-influencer-new.jpg",
             "video_file": "pet"
           }
         },
@@ -1323,21 +1323,21 @@
           "type": "video",
           "settings": {
             "video_file": "v1",
-            "poster_asset": "mr-influencer-1.jpg"
+            "poster": "shopify://shop_images/mr-influencer-1.jpg"
           }
         },
         "video_3": {
           "type": "video",
           "settings": {
             "video_file": "v3",
-            "poster_asset": "mr-influencer-3.jpg"
+            "poster": "shopify://shop_images/mr-influencer-3.jpg"
           }
         },
         "video_5": {
           "type": "video",
           "settings": {
             "video_file": "v5",
-            "poster_asset": "mr-influencer-5.jpg"
+            "poster": "shopify://shop_images/mr-influencer-5.jpg"
           }
         }
       },

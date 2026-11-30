@@ -55,14 +55,9 @@
                             <div class="t4s-footer-menu t4s-footer-menu-style{{ bk_stts.menu_style }}" style="--menu-mgb:{{ bk_stts.mgb }}px;--menu-mgb-mb:{{ bk_stts.mgb_mb }}px;">
                             <ul class="t4s-footer-linklist">
                                 {%- for link in bk_stts.menu.links -%}
-                                {%- assign link_title = link.title -%}
-                                {%- comment -%}US site: keep the product entry name consistent across the footer, desktop nav and mobile nav.{%- endcomment -%}
-                                {%- if bk_stts.menu.handle == 'footer-product-2024' and link_title == 'S1 Pro' -%}
-                                  {%- assign link_title = 'Ductless Portable Air Conditioner' -%}
-                                {%- endif -%}
                                 <li>
                                     <a href="{{ link.url }}" class="t4s-footer-link {% if link.current %}t4s-footer-link-active{% endif %}" {% if link.current%}  aria-current="page" {% endif %}>
-                                    {{ link_title | escape }}
+                                    {{ link.title | escape }}
                                     </a>
                                 </li>
                                 {%- endfor -%} 
